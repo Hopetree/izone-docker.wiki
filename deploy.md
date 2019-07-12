@@ -179,6 +179,8 @@ Creating izone_nginx ... done
 ```
 curl http://localhost
 ```
+浏览器效果：
+![image](https://user-images.githubusercontent.com/30201215/61143465-ea3f9b00-a504-11e9-9b26-f8c3f94e372f.png)
 
 要升级部署的项目，可以去看文章 [容器化部署博客（3）—— 更换服务器，5分钟完成项目迁移](https://tendcode.com/article/docker-rebuild/)
 
