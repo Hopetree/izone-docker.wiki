@@ -79,7 +79,7 @@ docker-compose config
 没有报错就说明格式没问题，可以查看一下环境变量是否传错
 
 ## step_04：修改 nginx配置
-由于项目默认给的nginx配置是我自己项目的，所以不适合其他人使用，这里把项目代码中nginx/conf.d/server_izone.conf 文件删除，然后在nginx/conf.d/ 目录中创建一个通用的配置（使用 localhost）：
+由于项目默认给的nginx配置是我自己项目的，所以不适合其他人使用，这里把项目代码中nginx/conf.d/ 目录中的配置文件全部删除，然后在nginx/conf.d/ 目录中创建一个通用的配置（使用 localhost）：
 ```
 cd nginx/conf.d && rm -f server_izone.conf
 vi default.conf
