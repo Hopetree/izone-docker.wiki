@@ -102,6 +102,8 @@ server {
     # web 服务使用80端口，并且添加别名跟本地域名保持一致
     location / {
         proxy_pass http://web:8000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
     }
 
     # 其他配置
